@@ -4,6 +4,7 @@
 .codex/
 .agents/
 .git/
+.gitrepo/
 
 # Build outputs and generated runtime artifacts
 build/
