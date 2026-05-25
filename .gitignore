@@ -1,0 +1,56 @@
+# Local editor and assistant state
+.vscode/
+.claude/
+.codex/
+.agents/
+.git/
+
+# Build outputs and generated runtime artifacts
+build/
+logs/**
+!logs/README.md
+
+# Local restored environment bundles
+MaliGPU-r25p0-env/
+
+# External source archives and expanded kernel trees
+sources/linux-*.tar
+sources/linux-*.tar.*
+sources/linux-*-src/
+sources/linux-*/
+
+# Locally cloned external source repositories
+sources/nest-mali-driver/
+sources/nest-mali-driver-full/
+sources/bootlin-mali-driver/
+sources/google-modules-gpu-*/
+
+# Generated kernel/module build products in source trees
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+.*.cmd
+*.cmd
+*.d
+*.a
+
+# Generated PoC compiler intermediates
+pocs/**/*.o
+pocs/**/*.ko
+pocs/**/*.mod
+pocs/**/*.mod.c
+pocs/**/modules.order
+pocs/**/Module.symvers
+pocs/**/.tmp_versions/
+pocs/**/.*.cmd
+
+# Runtime dumps and temporary files
+*.core
+core
+*.pid
+*.tmp
+*.swp
+*~
